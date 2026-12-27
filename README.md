@@ -138,6 +138,7 @@
 
 ## Tools
 - [OpenUPM](https://openupm.com) - Open Source Unity Package Registry.
+- [Unity Text Extractor](https://unitytextextractor.tech/) - Windows tool that scans a Unity project (scripts, prefabs, scenes, .asset) and exports every hardcoded string to one CSV with file and line number for localization.
 
 ## YouTube Channels
 - [Brackeys](https://www.youtube.com/user/Brackeys/videos) - Game Dev Tutorials
